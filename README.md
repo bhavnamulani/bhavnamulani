@@ -26,7 +26,7 @@ Exploring multiplatform development, on-device generative AI and LLM/RAG proof-o
 | --- | --- | --- |
 | [DayBook](https://github.com/bhavnamulani/DayBook) | Offline daily organizer, Compose, Room, DataStore and reactive state | Personal project; build verification pending |
 | [Gemini Android Demo](https://github.com/bhavnamulani/gemini-android-demo) | Firebase AI integration, MVVM and Compose | Proof of concept |
-| [Compose Clean Architecture Sample](https://github.com/bhavnamulani/compose-clean-architecture-sample) | Native Android architecture, data persistence, networking and tests | In development |
+| [Compose Clean Architecture Sample](https://github.com/bhavnamulani/compose-clean-architecture-sample) | Native Android architecture, data persistence, networking and tests | [Initial CI passed](https://github.com/bhavnamulani/compose-clean-architecture-sample/actions/runs/50240563171); device validation pending |
 | [Gemini Nano On-device GenAI Sample](https://github.com/bhavnamulani/gemini-nano-ondevice-genai-sample) | Local AI inference and device compatibility | In development |
 | [KMP Shared Module Sample](https://github.com/bhavnamulani/kmp-shared-module-sample) | Shared logic, Compose Multiplatform and Android/iOS | In development |
 

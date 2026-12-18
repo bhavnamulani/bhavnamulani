@@ -1,16 +1,37 @@
-## Hi there 👋
+# Bhavna Mulani
 
-<!--
-**bhavnamulani/bhavnamulani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Android Engineer | Kotlin | Jetpack Compose | KMP | GenAI**
 
-Here are some ideas to get you started:
+Hyderabad, India · [LinkedIn](https://www.linkedin.com/in/bhavna-mulani-8576b8111)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Senior Android Engineer with 10 years of software development experience.  
+Focused on maintainable mobile applications, modern Android architecture and reactive UI.  
+Exploring multiplatform development, on-device generative AI and LLM/RAG proof-of-concepts.
+
+## Technical expertise
+
+| Area | Skills |
+| --- | --- |
+| Languages | Kotlin, Java |
+| Mobile development | Jetpack Compose, Kotlin Multiplatform (KMP), React Native |
+| Architecture | MVVM, Clean Architecture, Hilt, Dagger |
+| Concurrency | Coroutines, Flow |
+| Data and networking | Room, Retrofit, OkHttp, Firebase |
+| Delivery | CI/CD, Jenkins, Fastlane, GitHub Actions |
+| AI | Gemini Nano, GenAI, LLM/RAG proof-of-concepts |
+
+## Featured Projects
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| [DayBook](https://github.com/bhavnamulani/DayBook) | Offline daily organizer, Compose, Room, DataStore and reactive state | Personal project; build verification pending |
+| [Gemini Android Demo](https://github.com/bhavnamulani/gemini-android-demo) | Firebase AI integration, MVVM and Compose | Proof of concept |
+| [Compose Clean Architecture Sample](https://github.com/bhavnamulani/compose-clean-architecture-sample) | Native Android architecture, data persistence, networking and tests | In development |
+| [Gemini Nano On-device GenAI Sample](https://github.com/bhavnamulani/gemini-nano-ondevice-genai-sample) | Local AI inference and device compatibility | In development |
+| [KMP Shared Module Sample](https://github.com/bhavnamulani/kmp-shared-module-sample) | Shared logic, Compose Multiplatform and Android/iOS | In development |
+
+These are personal projects and learning samples. Each repository documents its implementation status, design decisions and verification requirements.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/bhavna-mulani-8576b8111)
